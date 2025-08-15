@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'GlobalFloatingButton_Example' do
+  pod 'GlobalFloatingButton', :path => '../'
+
+  target 'GlobalFloatingButton_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
