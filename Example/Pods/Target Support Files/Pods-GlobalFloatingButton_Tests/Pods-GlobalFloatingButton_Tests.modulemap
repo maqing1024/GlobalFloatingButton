@@ -1,0 +1,6 @@
+framework module Pods_GlobalFloatingButton_Tests {
+  umbrella header "Pods-GlobalFloatingButton_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

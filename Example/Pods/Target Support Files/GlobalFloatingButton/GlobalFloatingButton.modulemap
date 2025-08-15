@@ -1,0 +1,6 @@
+framework module GlobalFloatingButton {
+  umbrella header "GlobalFloatingButton-umbrella.h"
+
+  export *
+  module * { export * }
+}

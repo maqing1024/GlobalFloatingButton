@@ -1,0 +1,16 @@
+PODS:
+  - GlobalFloatingButton (0.1.0)
+
+DEPENDENCIES:
+  - GlobalFloatingButton (from `../`)
+
+EXTERNAL SOURCES:
+  GlobalFloatingButton:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  GlobalFloatingButton: bc1b9bd0275035d2880ae82702b7a5d5f414da57
+
+PODFILE CHECKSUM: 8c3a6a48f74215372a80f968b2d68cd32fc5421c
+
+COCOAPODS: 1.16.2

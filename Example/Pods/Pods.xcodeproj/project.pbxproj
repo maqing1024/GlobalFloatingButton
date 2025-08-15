@@ -1,0 +1,794 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		425718A0B4E9388FDF9E4D6AD6A4D45D /* Pods-GlobalFloatingButton_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = D213871BCB060B099CDDCF91D8992FE9 /* Pods-GlobalFloatingButton_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5B9FF3C9E6A4D12144147B94DAC190EE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		5DAA3E3DBFEA0C825324AD266EE323C2 /* Pods-GlobalFloatingButton_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AE7C6596189B4F32B285B1A343F4405 /* Pods-GlobalFloatingButton_Tests-dummy.m */; };
+		5F91DF3FFD9172B7EFDC901B9BDB2ABF /* Pods-GlobalFloatingButton_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0BCC6943CC96B56C125BCDDCC7FCB7B7 /* Pods-GlobalFloatingButton_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7D94A4802ECBD51E90C357701D0D0968 /* GlobalFloatingButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 160E775860B455014E9513165B248430 /* GlobalFloatingButton.swift */; };
+		9D09DA22C9EA9E8E41C6758A36D9FABD /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		AE969CD633F34B5631A5FA68BB8B6D94 /* GlobalFloatingButton-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 689929E702687BCD966B1225C61D21D7 /* GlobalFloatingButton-dummy.m */; };
+		C7D9CB5611EB428E40DFA8800D104401 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		E98B6CB915DBA965FCBDCA09E9395C32 /* GlobalFloatingButton-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F6888101AE58298FE1B5317C3D42031 /* GlobalFloatingButton-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FC285D012D8549116B41975C940C81E3 /* Pods-GlobalFloatingButton_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DDFDE4CA9D29E6FF244D5DCA42956A3D /* Pods-GlobalFloatingButton_Example-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B34D6F94F6DB0DFB0ACEC7A74B487293 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C346322F71F564A857093691912BB01D;
+			remoteInfo = GlobalFloatingButton;
+		};
+		D716DCA7AADCD14714CACCC1C9A76AC3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E795CE2D32E9FBD9CE56B3C5E04868E4;
+			remoteInfo = "Pods-GlobalFloatingButton_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01A31C475E726ACC3706629CF0BB02DC /* Pods-GlobalFloatingButton_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		01D5F6F5AA6402FA7D03D6E2185D67A8 /* Pods-GlobalFloatingButton_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		0A8CEE975B20C8DF01E4E315C547F8C6 /* Pods-GlobalFloatingButton_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		0BCC6943CC96B56C125BCDDCC7FCB7B7 /* Pods-GlobalFloatingButton_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GlobalFloatingButton_Tests-umbrella.h"; sourceTree = "<group>"; };
+		160E775860B455014E9513165B248430 /* GlobalFloatingButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GlobalFloatingButton.swift; path = GlobalFloatingButton/Classes/GlobalFloatingButton.swift; sourceTree = "<group>"; };
+		1FCD3CAB12B5A84257319A4E63473979 /* GlobalFloatingButton.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GlobalFloatingButton.debug.xcconfig; sourceTree = "<group>"; };
+		2333AEE48F7735AEC3059BF6895F969B /* GlobalFloatingButton.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GlobalFloatingButton.modulemap; sourceTree = "<group>"; };
+		28681EC42789C2A8C6B7E6C8537F0091 /* Pods-GlobalFloatingButton_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Example.release.xcconfig"; sourceTree = "<group>"; };
+		30A0845FB9D18CDDF1BE4C51A272B2B6 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GlobalFloatingButton_Tests"; path = Pods_GlobalFloatingButton_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B639622B368A3B5C31FBE6B2BB924C5 /* Pods-GlobalFloatingButton_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GlobalFloatingButton; path = GlobalFloatingButton.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		50548B0B83DF19A019BB7AA0657C5882 /* Pods-GlobalFloatingButton_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GlobalFloatingButton_Tests.modulemap"; sourceTree = "<group>"; };
+		52BE52921E3F7B1394D8F0A2217A32B7 /* GlobalFloatingButton-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GlobalFloatingButton-Info.plist"; sourceTree = "<group>"; };
+		5EE74788E29B99C023FDFF0463D8B458 /* Pods-GlobalFloatingButton_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		689929E702687BCD966B1225C61D21D7 /* GlobalFloatingButton-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GlobalFloatingButton-dummy.m"; sourceTree = "<group>"; };
+		719CBF01CD752757401F2A409F426F6B /* GlobalFloatingButton.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GlobalFloatingButton.release.xcconfig; sourceTree = "<group>"; };
+		7214DF042073A4DF62D78FC61D4313E0 /* Pods-GlobalFloatingButton_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GlobalFloatingButton_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		7AE7C6596189B4F32B285B1A343F4405 /* Pods-GlobalFloatingButton_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GlobalFloatingButton_Tests-dummy.m"; sourceTree = "<group>"; };
+		7F6888101AE58298FE1B5317C3D42031 /* GlobalFloatingButton-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GlobalFloatingButton-umbrella.h"; sourceTree = "<group>"; };
+		836DB22AC8F556967B930BDDF188CDEB /* GlobalFloatingButton.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GlobalFloatingButton.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		89B8141051DAE311361AEC846AE83559 /* Pods-GlobalFloatingButton_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Example-Info.plist"; sourceTree = "<group>"; };
+		9D071628BE18C27A299760EE4C260DA5 /* Pods-GlobalFloatingButton_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GlobalFloatingButton_Example.modulemap"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A0356EA5A49FF498E3A31517C7290328 /* Pods-GlobalFloatingButton_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GlobalFloatingButton_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		ABA90A4610E67B857F4AA2A8A535502B /* Pods-GlobalFloatingButton_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Tests-Info.plist"; sourceTree = "<group>"; };
+		AD9374C0CDDFCA57AF205BEEF64762BD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		D213871BCB060B099CDDCF91D8992FE9 /* Pods-GlobalFloatingButton_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GlobalFloatingButton_Example-umbrella.h"; sourceTree = "<group>"; };
+		DDFDE4CA9D29E6FF244D5DCA42956A3D /* Pods-GlobalFloatingButton_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GlobalFloatingButton_Example-dummy.m"; sourceTree = "<group>"; };
+		DF38B5B1A7FBBA630AC4095ECDE93B6B /* Pods-GlobalFloatingButton_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GlobalFloatingButton_Example-frameworks.sh"; sourceTree = "<group>"; };
+		E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GlobalFloatingButton_Example"; path = Pods_GlobalFloatingButton_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC1469DC73B61AB088DAE783BB06B84E /* GlobalFloatingButton-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GlobalFloatingButton-prefix.pch"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1E54041F915C2D3744CACC1E34A0A853 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D09DA22C9EA9E8E41C6758A36D9FABD /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2020B880341DC1B825CB6FA72057F982 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7D9CB5611EB428E40DFA8800D104401 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1B87F7575A3D6A1012B6D366734AA41 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B9FF3C9E6A4D12144147B94DAC190EE /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CE2A218ADAEEBD4689D0449F7F263DA /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				91749385C36C6D89F22E217EE7AFF94B /* Pods-GlobalFloatingButton_Example */,
+				D20901BECD2F053A40E83E5E30A0FA9E /* Pods-GlobalFloatingButton_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		21443F93B582663FE87E3FBA811954FD /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F235BA6861FFFD431240A2ABEE7F0F4C /* GlobalFloatingButton */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		24E1E04FFBDC7D616C0EAACE6F6E95E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */,
+				E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */,
+				3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8E965294D4EE8D278BCFC21665DC8A7F /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				836DB22AC8F556967B930BDDF188CDEB /* GlobalFloatingButton.podspec */,
+				AD9374C0CDDFCA57AF205BEEF64762BD /* LICENSE */,
+				30A0845FB9D18CDDF1BE4C51A272B2B6 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		91749385C36C6D89F22E217EE7AFF94B /* Pods-GlobalFloatingButton_Example */ = {
+			isa = PBXGroup;
+			children = (
+				9D071628BE18C27A299760EE4C260DA5 /* Pods-GlobalFloatingButton_Example.modulemap */,
+				A0356EA5A49FF498E3A31517C7290328 /* Pods-GlobalFloatingButton_Example-acknowledgements.markdown */,
+				01D5F6F5AA6402FA7D03D6E2185D67A8 /* Pods-GlobalFloatingButton_Example-acknowledgements.plist */,
+				DDFDE4CA9D29E6FF244D5DCA42956A3D /* Pods-GlobalFloatingButton_Example-dummy.m */,
+				DF38B5B1A7FBBA630AC4095ECDE93B6B /* Pods-GlobalFloatingButton_Example-frameworks.sh */,
+				89B8141051DAE311361AEC846AE83559 /* Pods-GlobalFloatingButton_Example-Info.plist */,
+				D213871BCB060B099CDDCF91D8992FE9 /* Pods-GlobalFloatingButton_Example-umbrella.h */,
+				01A31C475E726ACC3706629CF0BB02DC /* Pods-GlobalFloatingButton_Example.debug.xcconfig */,
+				28681EC42789C2A8C6B7E6C8537F0091 /* Pods-GlobalFloatingButton_Example.release.xcconfig */,
+			);
+			name = "Pods-GlobalFloatingButton_Example";
+			path = "Target Support Files/Pods-GlobalFloatingButton_Example";
+			sourceTree = "<group>";
+		};
+		9CC89C03EFFE66CBF8E17D7F74CAC628 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2333AEE48F7735AEC3059BF6895F969B /* GlobalFloatingButton.modulemap */,
+				689929E702687BCD966B1225C61D21D7 /* GlobalFloatingButton-dummy.m */,
+				52BE52921E3F7B1394D8F0A2217A32B7 /* GlobalFloatingButton-Info.plist */,
+				EC1469DC73B61AB088DAE783BB06B84E /* GlobalFloatingButton-prefix.pch */,
+				7F6888101AE58298FE1B5317C3D42031 /* GlobalFloatingButton-umbrella.h */,
+				1FCD3CAB12B5A84257319A4E63473979 /* GlobalFloatingButton.debug.xcconfig */,
+				719CBF01CD752757401F2A409F426F6B /* GlobalFloatingButton.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GlobalFloatingButton";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				21443F93B582663FE87E3FBA811954FD /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				24E1E04FFBDC7D616C0EAACE6F6E95E7 /* Products */,
+				1CE2A218ADAEEBD4689D0449F7F263DA /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D20901BECD2F053A40E83E5E30A0FA9E /* Pods-GlobalFloatingButton_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				50548B0B83DF19A019BB7AA0657C5882 /* Pods-GlobalFloatingButton_Tests.modulemap */,
+				7214DF042073A4DF62D78FC61D4313E0 /* Pods-GlobalFloatingButton_Tests-acknowledgements.markdown */,
+				5EE74788E29B99C023FDFF0463D8B458 /* Pods-GlobalFloatingButton_Tests-acknowledgements.plist */,
+				7AE7C6596189B4F32B285B1A343F4405 /* Pods-GlobalFloatingButton_Tests-dummy.m */,
+				ABA90A4610E67B857F4AA2A8A535502B /* Pods-GlobalFloatingButton_Tests-Info.plist */,
+				0BCC6943CC96B56C125BCDDCC7FCB7B7 /* Pods-GlobalFloatingButton_Tests-umbrella.h */,
+				0A8CEE975B20C8DF01E4E315C547F8C6 /* Pods-GlobalFloatingButton_Tests.debug.xcconfig */,
+				3B639622B368A3B5C31FBE6B2BB924C5 /* Pods-GlobalFloatingButton_Tests.release.xcconfig */,
+			);
+			name = "Pods-GlobalFloatingButton_Tests";
+			path = "Target Support Files/Pods-GlobalFloatingButton_Tests";
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		F235BA6861FFFD431240A2ABEE7F0F4C /* GlobalFloatingButton */ = {
+			isa = PBXGroup;
+			children = (
+				160E775860B455014E9513165B248430 /* GlobalFloatingButton.swift */,
+				8E965294D4EE8D278BCFC21665DC8A7F /* Pod */,
+				9CC89C03EFFE66CBF8E17D7F74CAC628 /* Support Files */,
+			);
+			name = GlobalFloatingButton;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		8CF82B4D8544238CF2E5EA06A588741D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E98B6CB915DBA965FCBDCA09E9395C32 /* GlobalFloatingButton-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C6545C4E13516F882DA5D7317BFB3AB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F91DF3FFD9172B7EFDC901B9BDB2ABF /* Pods-GlobalFloatingButton_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5A95F8366E5A0552EF09F3714B6AAD2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				425718A0B4E9388FDF9E4D6AD6A4D45D /* Pods-GlobalFloatingButton_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		97DC6A0BA77AC0F6DEFAA67E7E809A89 /* Pods-GlobalFloatingButton_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1CC0E9842F4ECF04558703F29770F1BD /* Build configuration list for PBXNativeTarget "Pods-GlobalFloatingButton_Tests" */;
+			buildPhases = (
+				9C6545C4E13516F882DA5D7317BFB3AB /* Headers */,
+				E39F7E969A8F688EE466B1C13B6489A0 /* Sources */,
+				1E54041F915C2D3744CACC1E34A0A853 /* Frameworks */,
+				6A238480549E5E6077DA7359A5172DE0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9AA61D323CA260F1C0BF08E4B734283F /* PBXTargetDependency */,
+			);
+			name = "Pods-GlobalFloatingButton_Tests";
+			productName = Pods_GlobalFloatingButton_Tests;
+			productReference = 3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		C346322F71F564A857093691912BB01D /* GlobalFloatingButton */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABD0B6E7DA8E2AB01CD9B2CB7661E29F /* Build configuration list for PBXNativeTarget "GlobalFloatingButton" */;
+			buildPhases = (
+				8CF82B4D8544238CF2E5EA06A588741D /* Headers */,
+				C101B3F27BB57542066A34087749B249 /* Sources */,
+				2020B880341DC1B825CB6FA72057F982 /* Frameworks */,
+				1A5DDBBF874CFE9D46025361ABCCD322 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GlobalFloatingButton;
+			productName = GlobalFloatingButton;
+			productReference = 4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */;
+			productType = "com.apple.product-type.framework";
+		};
+		E795CE2D32E9FBD9CE56B3C5E04868E4 /* Pods-GlobalFloatingButton_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FBC6FEB6943BE5CB3A8FC666AFA27851 /* Build configuration list for PBXNativeTarget "Pods-GlobalFloatingButton_Example" */;
+			buildPhases = (
+				A5A95F8366E5A0552EF09F3714B6AAD2 /* Headers */,
+				50EBB14095AA1271298C314E4613EBC8 /* Sources */,
+				B1B87F7575A3D6A1012B6D366734AA41 /* Frameworks */,
+				3769C8C204A1FA7AB3D5B77868976812 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				29D129DC3A7DA4894E60148E6C7CD13B /* PBXTargetDependency */,
+			);
+			name = "Pods-GlobalFloatingButton_Example";
+			productName = Pods_GlobalFloatingButton_Example;
+			productReference = E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 24E1E04FFBDC7D616C0EAACE6F6E95E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C346322F71F564A857093691912BB01D /* GlobalFloatingButton */,
+				E795CE2D32E9FBD9CE56B3C5E04868E4 /* Pods-GlobalFloatingButton_Example */,
+				97DC6A0BA77AC0F6DEFAA67E7E809A89 /* Pods-GlobalFloatingButton_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A5DDBBF874CFE9D46025361ABCCD322 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3769C8C204A1FA7AB3D5B77868976812 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A238480549E5E6077DA7359A5172DE0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50EBB14095AA1271298C314E4613EBC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC285D012D8549116B41975C940C81E3 /* Pods-GlobalFloatingButton_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C101B3F27BB57542066A34087749B249 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D94A4802ECBD51E90C357701D0D0968 /* GlobalFloatingButton.swift in Sources */,
+				AE969CD633F34B5631A5FA68BB8B6D94 /* GlobalFloatingButton-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E39F7E969A8F688EE466B1C13B6489A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DAA3E3DBFEA0C825324AD266EE323C2 /* Pods-GlobalFloatingButton_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		29D129DC3A7DA4894E60148E6C7CD13B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GlobalFloatingButton;
+			target = C346322F71F564A857093691912BB01D /* GlobalFloatingButton */;
+			targetProxy = B34D6F94F6DB0DFB0ACEC7A74B487293 /* PBXContainerItemProxy */;
+		};
+		9AA61D323CA260F1C0BF08E4B734283F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GlobalFloatingButton_Example";
+			target = E795CE2D32E9FBD9CE56B3C5E04868E4 /* Pods-GlobalFloatingButton_Example */;
+			targetProxy = D716DCA7AADCD14714CACCC1C9A76AC3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5AC11E01B6234461B287565C01C23EEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1FCD3CAB12B5A84257319A4E63473979 /* GlobalFloatingButton.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton.modulemap";
+				PRODUCT_MODULE_NAME = GlobalFloatingButton;
+				PRODUCT_NAME = GlobalFloatingButton;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5F89A14E360A7D8B0A365056EB02020E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B639622B368A3B5C31FBE6B2BB924C5 /* Pods-GlobalFloatingButton_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GlobalFloatingButton_Tests/Pods-GlobalFloatingButton_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GlobalFloatingButton_Tests/Pods-GlobalFloatingButton_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		61762B747A6080EC87F8DC54822F7AFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 719CBF01CD752757401F2A409F426F6B /* GlobalFloatingButton.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GlobalFloatingButton/GlobalFloatingButton.modulemap";
+				PRODUCT_MODULE_NAME = GlobalFloatingButton;
+				PRODUCT_NAME = GlobalFloatingButton;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		9C1886A0B54F72F6B31B94FF32A34557 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 01A31C475E726ACC3706629CF0BB02DC /* Pods-GlobalFloatingButton_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GlobalFloatingButton_Example/Pods-GlobalFloatingButton_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GlobalFloatingButton_Example/Pods-GlobalFloatingButton_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B7DB88518B102848EBCA0C06FA08C282 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 28681EC42789C2A8C6B7E6C8537F0091 /* Pods-GlobalFloatingButton_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GlobalFloatingButton_Example/Pods-GlobalFloatingButton_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GlobalFloatingButton_Example/Pods-GlobalFloatingButton_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C59836D845B17541CDF78C8EB167E8B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0A8CEE975B20C8DF01E4E315C547F8C6 /* Pods-GlobalFloatingButton_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GlobalFloatingButton_Tests/Pods-GlobalFloatingButton_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GlobalFloatingButton_Tests/Pods-GlobalFloatingButton_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CC0E9842F4ECF04558703F29770F1BD /* Build configuration list for PBXNativeTarget "Pods-GlobalFloatingButton_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C59836D845B17541CDF78C8EB167E8B4 /* Debug */,
+				5F89A14E360A7D8B0A365056EB02020E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABD0B6E7DA8E2AB01CD9B2CB7661E29F /* Build configuration list for PBXNativeTarget "GlobalFloatingButton" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5AC11E01B6234461B287565C01C23EEE /* Debug */,
+				61762B747A6080EC87F8DC54822F7AFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FBC6FEB6943BE5CB3A8FC666AFA27851 /* Build configuration list for PBXNativeTarget "Pods-GlobalFloatingButton_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C1886A0B54F72F6B31B94FF32A34557 /* Debug */,
+				B7DB88518B102848EBCA0C06FA08C282 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
