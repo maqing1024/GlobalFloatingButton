@@ -5,25 +5,45 @@
 [![License](https://img.shields.io/cocoapods/l/GlobalFloatingButton.svg?style=flat)](https://cocoapods.org/pods/GlobalFloatingButton)
 [![Platform](https://img.shields.io/cocoapods/p/GlobalFloatingButton.svg?style=flat)](https://cocoapods.org/pods/GlobalFloatingButton)
 
-## Example
+---
 
-To run the example project, clone the repo, and run `pod install` from the Example directory first.
+## Overview
+
+`GlobalFloatingButton` is a lightweight, highly customizable floating button for iOS. It can be used globally across the app or attached to a specific view.  
+
+**Features:**
+
+- **Draggable & Snap-to-Edge**: Drag the button anywhere, and it can automatically snap to edges.  
+- **Flexible Snap Directions**: Snap to left/right, top/bottom, or all edges.  
+- **Safe Area Aware**: Automatically avoids notch, home indicator, and other safe areas.  
+- **Customizable Appearance**: Supports custom size, image, corner radius, shadow, and background color for different states.  
+- **Global Singleton or Multiple Instances**: Easy to use as a shared floating button or create multiple independent buttons.  
+
+---
 
 ## Requirements
 
+- iOS 11.0+  
+- Swift 5.0+  
+
+---
+
 ## Installation
 
-GlobalFloatingButton is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
+`GlobalFloatingButton` is available through [CocoaPods](https://cocoapods.org).  
+
+1. Add the following line to your Podfile:
 
 ```ruby
+
 pod 'GlobalFloatingButton'
+
 ```
 
-## Author
+2.Run:
 
-24380239, mark@bear.com
+```ruby
 
-## License
+pod install
 
-GlobalFloatingButton is available under the MIT license. See the LICENSE file for more info.
+```
