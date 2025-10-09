@@ -32,7 +32,7 @@
 
 `GlobalFloatingButton` is available through [CocoaPods](https://cocoapods.org).  
 
-1. Add the following line to your Podfile:
+1.Add the following line to your Podfile:
 
 ```ruby
 

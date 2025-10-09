@@ -45,11 +45,11 @@
 		1FCD3CAB12B5A84257319A4E63473979 /* GlobalFloatingButton.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GlobalFloatingButton.debug.xcconfig; sourceTree = "<group>"; };
 		2333AEE48F7735AEC3059BF6895F969B /* GlobalFloatingButton.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GlobalFloatingButton.modulemap; sourceTree = "<group>"; };
 		28681EC42789C2A8C6B7E6C8537F0091 /* Pods-GlobalFloatingButton_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Example.release.xcconfig"; sourceTree = "<group>"; };
-		30A0845FB9D18CDDF1BE4C51A272B2B6 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		30A0845FB9D18CDDF1BE4C51A272B2B6 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GlobalFloatingButton_Tests"; path = Pods_GlobalFloatingButton_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A053A125CD6D3460E01DF1294164C60 /* Pods_GlobalFloatingButton_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GlobalFloatingButton_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B639622B368A3B5C31FBE6B2BB924C5 /* Pods-GlobalFloatingButton_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GlobalFloatingButton_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GlobalFloatingButton; path = GlobalFloatingButton.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GlobalFloatingButton.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		50548B0B83DF19A019BB7AA0657C5882 /* Pods-GlobalFloatingButton_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GlobalFloatingButton_Tests.modulemap"; sourceTree = "<group>"; };
 		52BE52921E3F7B1394D8F0A2217A32B7 /* GlobalFloatingButton-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GlobalFloatingButton-Info.plist"; sourceTree = "<group>"; };
 		5EE74788E29B99C023FDFF0463D8B458 /* Pods-GlobalFloatingButton_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
@@ -58,17 +58,17 @@
 		7214DF042073A4DF62D78FC61D4313E0 /* Pods-GlobalFloatingButton_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GlobalFloatingButton_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		7AE7C6596189B4F32B285B1A343F4405 /* Pods-GlobalFloatingButton_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GlobalFloatingButton_Tests-dummy.m"; sourceTree = "<group>"; };
 		7F6888101AE58298FE1B5317C3D42031 /* GlobalFloatingButton-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GlobalFloatingButton-umbrella.h"; sourceTree = "<group>"; };
-		836DB22AC8F556967B930BDDF188CDEB /* GlobalFloatingButton.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GlobalFloatingButton.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		836DB22AC8F556967B930BDDF188CDEB /* GlobalFloatingButton.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = GlobalFloatingButton.podspec; sourceTree = "<group>"; tabWidth = 2; };
 		89B8141051DAE311361AEC846AE83559 /* Pods-GlobalFloatingButton_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Example-Info.plist"; sourceTree = "<group>"; };
 		9D071628BE18C27A299760EE4C260DA5 /* Pods-GlobalFloatingButton_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GlobalFloatingButton_Example.modulemap"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A0356EA5A49FF498E3A31517C7290328 /* Pods-GlobalFloatingButton_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GlobalFloatingButton_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		ABA90A4610E67B857F4AA2A8A535502B /* Pods-GlobalFloatingButton_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GlobalFloatingButton_Tests-Info.plist"; sourceTree = "<group>"; };
-		AD9374C0CDDFCA57AF205BEEF64762BD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		AD9374C0CDDFCA57AF205BEEF64762BD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		D213871BCB060B099CDDCF91D8992FE9 /* Pods-GlobalFloatingButton_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GlobalFloatingButton_Example-umbrella.h"; sourceTree = "<group>"; };
 		DDFDE4CA9D29E6FF244D5DCA42956A3D /* Pods-GlobalFloatingButton_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GlobalFloatingButton_Example-dummy.m"; sourceTree = "<group>"; };
 		DF38B5B1A7FBBA630AC4095ECDE93B6B /* Pods-GlobalFloatingButton_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GlobalFloatingButton_Example-frameworks.sh"; sourceTree = "<group>"; };
-		E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GlobalFloatingButton_Example"; path = Pods_GlobalFloatingButton_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods_GlobalFloatingButton_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GlobalFloatingButton_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		EC1469DC73B61AB088DAE783BB06B84E /* GlobalFloatingButton-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GlobalFloatingButton-prefix.pch"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -120,9 +120,9 @@
 		24E1E04FFBDC7D616C0EAACE6F6E95E7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */,
-				E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */,
-				3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */,
+				4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton.framework */,
+				E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods_GlobalFloatingButton_Example.framework */,
+				3A053A125CD6D3460E01DF1294164C60 /* Pods_GlobalFloatingButton_Tests.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -269,7 +269,7 @@
 			);
 			name = "Pods-GlobalFloatingButton_Tests";
 			productName = Pods_GlobalFloatingButton_Tests;
-			productReference = 3A053A125CD6D3460E01DF1294164C60 /* Pods-GlobalFloatingButton_Tests */;
+			productReference = 3A053A125CD6D3460E01DF1294164C60 /* Pods_GlobalFloatingButton_Tests.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		C346322F71F564A857093691912BB01D /* GlobalFloatingButton */ = {
@@ -287,7 +287,7 @@
 			);
 			name = GlobalFloatingButton;
 			productName = GlobalFloatingButton;
-			productReference = 4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton */;
+			productReference = 4AE808200CF37144C9CEF1ABABF1F2FA /* GlobalFloatingButton.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		E795CE2D32E9FBD9CE56B3C5E04868E4 /* Pods-GlobalFloatingButton_Example */ = {
@@ -306,7 +306,7 @@
 			);
 			name = "Pods-GlobalFloatingButton_Example";
 			productName = Pods_GlobalFloatingButton_Example;
-			productReference = E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods-GlobalFloatingButton_Example */;
+			productReference = E2450E61CBDCCDE5E0BEC2525886AAE2 /* Pods_GlobalFloatingButton_Example.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -327,8 +327,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 24E1E04FFBDC7D616C0EAACE6F6E95E7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -570,8 +568,7 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
