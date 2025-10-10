@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "8ie-xW-0ye.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"  Copyright (c) 2015 CocoaPods. All rights reserved.\"; ObjectID = \"8ie-xW-0ye\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "  Copyright (c) 2015 CocoaPods. All rights reserved."
+          }
+        }
+      }
+    },
+    "kId-c2-rCX.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"GlobalFloatingButton\"; ObjectID = \"kId-c2-rCX\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "GlobalFloatingButton"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
